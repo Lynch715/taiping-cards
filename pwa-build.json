@@ -1,40 +1,40 @@
 {
-  "version": "0.9.0-8ff1def8bb7c",
+  "version": "0.9.0-b8fde18dc8c0",
   "deferredFont": "./fonts/NotoSerifSC-ext.woff2",
   "files": [
     {
-      "url": "./assets/BattleScene-Dml--fSX.js",
-      "revision": "07e0458ef85b6aed4aeda4f7c98f7c83879663434ae8170515a1af3359e8fcd2",
+      "url": "./assets/BattleScene-6A9-FZ8Q.js",
+      "revision": "0a87f60a4936e24332946a581d1fbe34bfbd574a7efec34226415fb66b3ed402",
       "bytes": 381171
     },
     {
-      "url": "./assets/BitmapFont-BDvtxgH6.js",
-      "revision": "0273f62a121bc7480f848018b36462b7bf55c6c17c413ee45a9d7e7ceeb0d368",
+      "url": "./assets/BitmapFont-B2SA8fZf.js",
+      "revision": "d6b04ab54b7744077f984fe96f6c149d7f332ca029896bdabebdede2339cdba9",
       "bytes": 1116
     },
     {
-      "url": "./assets/CanvasRenderer-Bmn9PaVm.js",
-      "revision": "2d333443501871b7bd004a039bfd6a855a2a4107bc3a8a634532dba61b012b9a",
+      "url": "./assets/CanvasRenderer-TrpXOKes.js",
+      "revision": "6b94d03989a6fe989307a0ab20cc40a4f1cd8738fcd6487c2ea8ffdcbb6c71d1",
       "bytes": 18473
     },
     {
-      "url": "./assets/Filter-BNEAtbE7.js",
-      "revision": "39bd8a2691781fb2422165bb7bc666588cafee1fc7f661be369a0ac26952dfe9",
+      "url": "./assets/Filter-BuPpvMzC.js",
+      "revision": "e503928baa2b4da705b0af9421eb3f04dfb20f38d9a9a8d14ef3e1e3bd46694a",
       "bytes": 910
     },
     {
-      "url": "./assets/RenderTargetSystem-CjD0Ylhx.js",
-      "revision": "fd21a389041d6626b4bfd481abcefb3d0eb4affe5448548fc5c8ff81df068968",
+      "url": "./assets/RenderTargetSystem-DMUDZaWV.js",
+      "revision": "39b4f54a42c27d317736e350ac53e8014ea92165949a72c63ade486518e26253",
       "bytes": 53932
     },
     {
-      "url": "./assets/WebGLRenderer-Cf0JvmzP.js",
-      "revision": "d268e9a9e1845b086a5308a23d629c12b40275e24770bc431c090ffceaa620b2",
+      "url": "./assets/WebGLRenderer-30qpmgUF.js",
+      "revision": "1f3738eab18ac8c68c775c472e711f81d20a5f4fe1f4c20afde2c9677fb02bf6",
       "bytes": 73752
     },
     {
-      "url": "./assets/WebGPURenderer-W3Siu1GL.js",
-      "revision": "145df8e2647226d49353d484c82134c450ff68b960dd89d700b66f87f37fff6a",
+      "url": "./assets/WebGPURenderer-Bc8Vmt11.js",
+      "revision": "d38ffb4b247cd9c8b34d6797970119e419fe28fb8c09a4020aecff512f124dc1",
       "bytes": 56420
     },
     {
@@ -58,8 +58,8 @@
       "bytes": 144546
     },
     {
-      "url": "./assets/browserAll-xU4KiMxZ.js",
-      "revision": "c703a204f49b28096d960716c04de64f68c93606e1e538ec2ce02b29eed3c5ab",
+      "url": "./assets/browserAll-LFNYxf9m.js",
+      "revision": "dd0666b77abccbbab73036a241e6be2f2ec5273e92fa4c116b0971014a379531",
       "bytes": 44176
     },
     {
@@ -1508,13 +1508,13 @@
       "bytes": 38004
     },
     {
-      "url": "./assets/formation-worker-B6Fk6cjb.js",
-      "revision": "aa89b99cc597cbef0837fbeeb6e46106aeccaafd9b336492083aea51415ce2bc",
-      "bytes": 327923
+      "url": "./assets/formation-worker-BQFS6mvp.js",
+      "revision": "b8a948fa82a6a6268dcebcdd9f1ff475f7a2f36b3ebe96bf1e914cde6f060334",
+      "bytes": 327908
     },
     {
-      "url": "./assets/getTexelRangeRects-CNGA7BaN.js",
-      "revision": "7c28dc0681e7469550f5ca4a81d3b5975c8ae2523eedd8afe5edc4a0d9473e7d",
+      "url": "./assets/getTexelRangeRects-Bz5TNCXj.js",
+      "revision": "a7773f1c17b22c04ee60d2929c5ffda412bfde76f9fe7efe5b346f7fa08146a0",
       "bytes": 10314
     },
     {
@@ -1523,9 +1523,9 @@
       "bytes": 59968
     },
     {
-      "url": "./assets/index-pkLqtidC.js",
-      "revision": "acb966447552fef46423fa117dbc20c37639697c16a3cfbf31540c7e61243575",
-      "bytes": 638756
+      "url": "./assets/index-C-C-llMP.js",
+      "revision": "d8c06312baf0582e1dc6ac8efdf658defefffc7ccfa815b26b7496178dfa440b",
+      "bytes": 638741
     },
     {
       "url": "./assets/ui/portrait-unavailable.svg",
@@ -1533,8 +1533,8 @@
       "bytes": 415
     },
     {
-      "url": "./assets/webworkerAll-ML_bxGib.js",
-      "revision": "f3b37932c77900541cfdde9ef6f31a42dadbd1072e2b855d4b3b73cd95a334bb",
+      "url": "./assets/webworkerAll-BD9TvcR3.js",
+      "revision": "f7a5a1909c5f529d18b6c673a3734912c97ee47ec9c301fa89f9cb81a8367d83",
       "bytes": 15217
     },
     {
@@ -1589,7 +1589,7 @@
     },
     {
       "url": "./index.html",
-      "revision": "ea3e2e2d9772ef1935b1d43d0e9b9e5d02f356705348cbefcf94c7c423b98f28",
+      "revision": "8c313ff315d0885396377958b43a4a4ccb99ae3116160c891321e3300ea3d8b7",
       "bytes": 1205
     },
     {
@@ -1599,25 +1599,25 @@
     }
   ],
   "core": [
-    "./assets/BattleScene-Dml--fSX.js",
-    "./assets/BitmapFont-BDvtxgH6.js",
-    "./assets/CanvasRenderer-Bmn9PaVm.js",
-    "./assets/Filter-BNEAtbE7.js",
-    "./assets/RenderTargetSystem-CjD0Ylhx.js",
-    "./assets/WebGLRenderer-Cf0JvmzP.js",
-    "./assets/WebGPURenderer-W3Siu1GL.js",
+    "./assets/BattleScene-6A9-FZ8Q.js",
+    "./assets/BitmapFont-B2SA8fZf.js",
+    "./assets/CanvasRenderer-TrpXOKes.js",
+    "./assets/Filter-BuPpvMzC.js",
+    "./assets/RenderTargetSystem-DMUDZaWV.js",
+    "./assets/WebGLRenderer-30qpmgUF.js",
+    "./assets/WebGPURenderer-Bc8Vmt11.js",
     "./assets/battle/bg_battle_defend.webp",
     "./assets/battle/bg_battle_land.webp",
     "./assets/battle/bg_battle_river.webp",
     "./assets/battle/bg_battle_siege.webp",
-    "./assets/browserAll-xU4KiMxZ.js",
+    "./assets/browserAll-LFNYxf9m.js",
     "./assets/equipment/sprite-64.webp",
-    "./assets/formation-worker-B6Fk6cjb.js",
-    "./assets/getTexelRangeRects-CNGA7BaN.js",
+    "./assets/formation-worker-BQFS6mvp.js",
+    "./assets/getTexelRangeRects-Bz5TNCXj.js",
     "./assets/index-BqFgCxrX.css",
-    "./assets/index-pkLqtidC.js",
+    "./assets/index-C-C-llMP.js",
     "./assets/ui/portrait-unavailable.svg",
-    "./assets/webworkerAll-ML_bxGib.js",
+    "./assets/webworkerAll-BD9TvcR3.js",
     "./favicon.ico",
     "./favicon.svg",
     "./fonts/NotoSerifSC-core.woff2",
@@ -3280,10 +3280,10 @@
       ]
     }
   },
-  "totalBytes": 43974807,
+  "totalBytes": 43974777,
   "initialCacheFiles": 102,
-  "initialCacheBytes": 5040541,
-  "firstInstallUpperBound": 10418302,
-  "allUnlockedCacheBytes": 9457717,
-  "allUnlockedInstallUpperBound": 19252654
+  "initialCacheBytes": 5040511,
+  "firstInstallUpperBound": 10418242,
+  "allUnlockedCacheBytes": 9457687,
+  "allUnlockedInstallUpperBound": 19252594
 }
